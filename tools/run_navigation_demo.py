@@ -48,7 +48,9 @@ def run_demo(length_m: int, blocked: bool = False) -> dict[str, object]:
             virtual_gps = data.body("escort_robot").xpos
             error = hypot(float(virtual_gps[0]) - target_x, float(virtual_gps[1]) - target_y)
             max_location_error_m = max(max_location_error_m, error)
-            if abs(float(virtual_gps[1])) > 1.12:  # path half-width 1.5 m minus 0.38 m chassis half-width
+            if not (0.0 <= float(virtual_gps[0]) <= length_m and abs(float(virtual_gps[1])) <= 1.12):
+                # The route endpoints bound x; 1.12 m is the lateral path margin
+                # after reserving 0.38 m for the temporary robot's half-width.
                 off_path_snapshots += 1
             snapshots += 1
 

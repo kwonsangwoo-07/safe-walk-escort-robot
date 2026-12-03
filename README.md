@@ -21,6 +21,11 @@
 - [D03 요구사항 명세](docs/requirements.md): 요구사항 계층, 수치 목표, 우선순위, 판정 방법
 - [개발 범위와 완료 기준](docs/development-scope.md): 이번 단계의 합격 조건과 단계별 확인 방법
 - [03 Design 초안](docs/design.md): 시스템 구조, 장면 구성, 안전 개념
+- [5일차 기능 분해서](docs/functions.md): F-01~F-08의 역할, 정상·차단·경로 없음 흐름, 요구사항과 코드 연결
+- [5일차 개념 설계서](docs/concept.md): 이동 형태 후보 비교와 임시 4바퀴형 장면 선택 근거
+- [개발 환경 명세](docs/env.md): 확인된 버전, 설치·시험 명령, 오류 확인 순서
+- [산출물 목록](docs/register.md): 문서·장면·시험의 작성 상태와 남은 항목
+- [5일차 작업 및 실행 확인 기록](docs/day5-verification.md): 네 시나리오 결과와 해석 범위
 - [MuJoCo 500m 장면](scenes/safe_walk_500m.xml), [2km 장면](scenes/safe_walk_2000m.xml): 첫 배치 장면 v0
 - [판정 코드](src/judge.py)와 [판정 테스트](tests/test_judge.py)
 - [경로 탐색](src/navigation.py), [MuJoCo 이동 시연](tools/run_navigation_demo.py), [핵심 기능 테스트](tests/test_navigation.py)
