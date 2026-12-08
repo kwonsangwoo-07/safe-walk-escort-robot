@@ -28,6 +28,9 @@
 | `tests/test_navigation.py` | 현재 Must 기능의 정상·차단·경로 없음·통합 시험 |
 | `models/escort_wheeled_v1.xml` | 6일차 바퀴 관절과 본체 치수 모델 |
 | `tools/check_mechanism.py`, `tests/test_mechanism.py` | MuJoCo 기하 계산·렌더링과 정적 회전 여유 시험 |
+| `models/escort_wheeled_v2.xml` | 7일차 이상적 바퀴 토크 제한·거리 센서 사이트·가상 위치 센서 모델 |
+| `tools/check_drive.py`, `tools/check_sensors.py` | 구동·전력 가정 계산과 MuJoCo 광선 교차 확인 |
+| `tests/test_drive_sensors.py` | 7일차 설계 조건과 일부러 실패시킨 반례의 자동 시험 |
 | `src/judge.py`, `tests/test_judge.py` | 이전 요구사항 초안의 기록 판정 예제. 현재 Must 합격 건수와 분리 |
 
 ## 설치와 단계별 확인

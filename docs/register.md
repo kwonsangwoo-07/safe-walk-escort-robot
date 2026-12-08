@@ -21,6 +21,11 @@
 | — | 6일차 기구 모델과 그림 | [기구 v1 XML](../models/escort_wheeled_v1.xml), [사선 보기](images/escort_v1_oblique.png), [위에서 보기](images/escort_v1_top.png) | 03 Design, 6일차 | 모델 로딩·렌더링 확인 | 두 바퀴 관절과 실제 MuJoCo 화면 |
 | — | 6일차 모델 확인 결과 | [day6-verification.md](day6-verification.md), [기구 확인 시험](../tests/test_mechanism.py) | 검증 기록 | 40개 자동 시험 통과·팀 검토 대기 | 정적 외곽·회전 여유와 결과 해석 |
 | — | 4→5→6일차 발표 메모 | [presentation-notes.md](presentation-notes.md) | 발표 준비 | 작성·팀 검토 대기 | 단계별 변화, 실제 MuJoCo 그림, 설명 문안 |
+| — | 7일차 구동·전기 설계서 | [drive.md](drive.md) | 03 Design, 7일차 | 작성·팀 검토 대기 | 토크·속도·전력 예산·전원 연결 |
+| — | 7일차 센서 설계서 | [sensors.md](sensors.md) | 03 Design, 7일차 | 작성·팀 검토 대기 | 기능별 감지·높이별 광선 비교·가상 위치 |
+| — | 7일차 BOM | [bom.md](bom.md) | 03 Design, 7일차 | 사양 목표 초안·팀 검토 대기 | 부품·수량·시뮬레이션 요소·근거 연결 |
+| — | 7일차 모델·확인 그림 | [기구 v2 XML](../models/escort_wheeled_v2.xml), [토크 그래프](images/drive_torque_v2.svg), [센서 그림](images/sensor_height_v2.png) | 03 Design, 7일차 | 모델 로딩·그림 확인 | 이상적 토크 상한과 센서 설치점 |
+| — | 7일차 실행 확인 기록 | [day7-verification.md](day7-verification.md), [설계 시험](../tests/test_drive_sensors.py) | 검증 기록 | 실행 확인·팀 검토 대기 | 계산값·광선 적중·반례 시험 |
 
 ## 5일차 반영 내역
 

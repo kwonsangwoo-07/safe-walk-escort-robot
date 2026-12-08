@@ -30,6 +30,9 @@
 - [D07 장면 구성 갱신](docs/scene.md): 기존 경로 장면 v0와 기구 모델 v1의 차이
 - [6일차 실행 결과](docs/day6-verification.md): 기구 모델의 치수·회전 여유와 실제 MuJoCo 그림
 - [4→5→6일차 발표 메모](docs/presentation-notes.md): 한 장 요약과 약 45초 설명 예시
+- [7일차 구동·전기 설계](docs/drive.md), [센서 설계](docs/sensors.md), [BOM](docs/bom.md)
+- [7일차 설계 확인 기록](docs/day7-verification.md): 바퀴 토크·전력 예산과 거리 센서 높이 시험
+- [기구·센서 모델 v2](models/escort_wheeled_v2.xml): 이상적 바퀴 토크 제한과 센서 위치를 표현한 별도 모델
 - [기구 모델 v1](models/escort_wheeled_v1.xml), [기구 확인 코드](tools/check_mechanism.py), [기구 확인 시험](tests/test_mechanism.py)
 - [MuJoCo 500m 장면](scenes/safe_walk_500m.xml), [2km 장면](scenes/safe_walk_2000m.xml): 첫 배치 장면 v0
 - [판정 코드](src/judge.py)와 [판정 테스트](tests/test_judge.py)
@@ -48,6 +51,8 @@ uv run python tools/run_navigation_demo.py --length 500 --blocked
 uv run python tools/run_navigation_demo.py --length 2000
 uv run python tools/run_navigation_demo.py --length 2000 --blocked
 uv run python tools/check_mechanism.py --render
+uv run python tools/check_drive.py --graph
+uv run python tools/check_sensors.py --render
 uv run python -m mujoco.viewer --mjcf=scenes/safe_walk_500m.xml
 ```
 
