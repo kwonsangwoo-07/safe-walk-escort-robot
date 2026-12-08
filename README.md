@@ -26,6 +26,11 @@
 - [개발 환경 명세](docs/env.md): 확인된 버전, 설치·시험 명령, 오류 확인 순서
 - [산출물 목록](docs/register.md): 문서·장면·시험의 작성 상태와 남은 항목
 - [5일차 작업 및 실행 확인 기록](docs/day5-verification.md): 네 시나리오 결과와 해석 범위
+- [6일차 기구 설계서](docs/mechanism.md): 바퀴 관절·치수·회전 범위 계산과 MuJoCo 확인 그림
+- [D07 장면 구성 갱신](docs/scene.md): 기존 경로 장면 v0와 기구 모델 v1의 차이
+- [6일차 실행 결과](docs/day6-verification.md): 기구 모델의 치수·회전 여유와 실제 MuJoCo 그림
+- [4→5→6일차 발표 메모](docs/presentation-notes.md): 한 장 요약과 약 45초 설명 예시
+- [기구 모델 v1](models/escort_wheeled_v1.xml), [기구 확인 코드](tools/check_mechanism.py), [기구 확인 시험](tests/test_mechanism.py)
 - [MuJoCo 500m 장면](scenes/safe_walk_500m.xml), [2km 장면](scenes/safe_walk_2000m.xml): 첫 배치 장면 v0
 - [판정 코드](src/judge.py)와 [판정 테스트](tests/test_judge.py)
 - [경로 탐색](src/navigation.py), [MuJoCo 이동 시연](tools/run_navigation_demo.py), [핵심 기능 테스트](tests/test_navigation.py)
@@ -42,6 +47,7 @@ uv run python tools/run_navigation_demo.py --length 500
 uv run python tools/run_navigation_demo.py --length 500 --blocked
 uv run python tools/run_navigation_demo.py --length 2000
 uv run python tools/run_navigation_demo.py --length 2000 --blocked
+uv run python tools/check_mechanism.py --render
 uv run python -m mujoco.viewer --mjcf=scenes/safe_walk_500m.xml
 ```
 

@@ -10,13 +10,17 @@
 | D04 | 테스트 시나리오·요구사항 추적표 | — | 02 Requirements | 별도 문서 미작성 | 현재 시험은 [test_navigation.py](../tests/test_navigation.py)에 존재 |
 | D05 | 일정·작업 분담·위험 목록 | — | 02 Requirements | 저장소 미등록 | 팀 계획 확인 필요 |
 | D06 | 시스템 구조·정보 흐름 | [design.md](design.md) | 03 Design | 초안 | 1차 흐름과 후속 서비스 구상을 구분 |
-| D07 | MuJoCo 장면 구성표 | [design.md](design.md), [500 m XML](../scenes/safe_walk_500m.xml), [2,000 m XML](../scenes/safe_walk_2000m.xml) | 03 Design | 초안·장면 파일 작성 | 정적 배치 장면과 임시 표지 |
+| D07 | MuJoCo 장면 구성표 | [scene.md](scene.md), [500 m XML](../scenes/safe_walk_500m.xml), [2,000 m XML](../scenes/safe_walk_2000m.xml) | 03 Design | 6일차 갱신·팀 검토 대기 | 기존 경로 장면 v0와 기구 v1을 구분 |
 | D08 | 안전 개념 | [design.md](design.md) | 03 Design | 초안 | 경계 이탈만 현재 확인, 충돌은 후속 검증 |
 | — | 기능 분해서 | [functions.md](functions.md) | 03 Design, 5일차 | 작성·검토 대기 | F-01~F-08, 요구사항·코드·시험 연결 |
 | — | 개념 설계서 | [concept.md](concept.md) | 03 Design, 5일차 | 작성·검토 대기 | 1차 임시 바퀴형 외형과 형태 후보 비교 |
 | — | 개발 환경 명세 | [env.md](env.md) | 03 Design, 5일차 | 작성·검토 대기 | 설치·실행 버전과 확인 명령 |
 | — | 개발 범위·완료 기준 | [development-scope.md](development-scope.md) | 개발 계획 | 작성·검토 대기 | 1차 완료와 전체 로봇 완성 구분 |
 | — | 5일차 실행 확인 기록 | [day5-verification.md](day5-verification.md) | 검증 기록 | 실행 확인·팀 검토 대기 | 현재 자동 시험과 네 시나리오 결과 |
+| — | 6일차 기구 설계서 | [mechanism.md](mechanism.md) | 03 Design, 6일차 | 작성·팀 검토 대기 | 목표 위치·관절·치수·정적 회전 여유 |
+| — | 6일차 기구 모델과 그림 | [기구 v1 XML](../models/escort_wheeled_v1.xml), [사선 보기](images/escort_v1_oblique.png), [위에서 보기](images/escort_v1_top.png) | 03 Design, 6일차 | 모델 로딩·렌더링 확인 | 두 바퀴 관절과 실제 MuJoCo 화면 |
+| — | 6일차 모델 확인 결과 | [day6-verification.md](day6-verification.md), [기구 확인 시험](../tests/test_mechanism.py) | 검증 기록 | 40개 자동 시험 통과·팀 검토 대기 | 정적 외곽·회전 여유와 결과 해석 |
+| — | 4→5→6일차 발표 메모 | [presentation-notes.md](presentation-notes.md) | 발표 준비 | 작성·팀 검토 대기 | 단계별 변화, 실제 MuJoCo 그림, 설명 문안 |
 
 ## 5일차 반영 내역
 

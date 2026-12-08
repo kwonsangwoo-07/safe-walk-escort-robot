@@ -7,7 +7,7 @@
 | 항목 | 프로젝트 기준 | 이번 작업에서 확인한 로컬 값 |
 | --- | --- | --- |
 | 운영 체제·셸 | Windows, PowerShell 명령 예시 | Windows, PowerShell |
-| Python | `pyproject.toml`에서 **3.11 이상** | **3.12.14** |
+| Python | `pyproject.toml`에서 **3.11 이상** | **3.12.16** (2026-12-08 재구성 후 확인) |
 | 의존성 관리 | `uv`, `pyproject.toml`, `uv.lock` | `uv` **0.12.10** |
 | MuJoCo | `mujoco>=3.17,<4` | **3.17.0** |
 | pytest | 개발 의존성 `pytest>=8,<10` | **9.2.0** |
@@ -26,6 +26,8 @@
 | `src/navigation.py` | 보행 연결 지도와 최단 경로 탐색 |
 | `tools/run_navigation_demo.py` | 차단 시나리오 설정, mocap 이동, 가상 위치 읽기, JSON 결과 출력 |
 | `tests/test_navigation.py` | 현재 Must 기능의 정상·차단·경로 없음·통합 시험 |
+| `models/escort_wheeled_v1.xml` | 6일차 바퀴 관절과 본체 치수 모델 |
+| `tools/check_mechanism.py`, `tests/test_mechanism.py` | MuJoCo 기하 계산·렌더링과 정적 회전 여유 시험 |
 | `src/judge.py`, `tests/test_judge.py` | 이전 요구사항 초안의 기록 판정 예제. 현재 Must 합격 건수와 분리 |
 
 ## 설치와 단계별 확인
