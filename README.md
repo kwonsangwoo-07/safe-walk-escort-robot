@@ -17,8 +17,11 @@
 
 ## 현재 작업물
 
+- [1일차 D02 팀 차터](docs/charter.md): 목표·범위·플랫폼과 팀 역할 초안
 - [D01 문제 정의서](docs/problem.md): 대표 사용자, 현재 귀가 흐름, 불편의 숫자와 근거, 로봇이 맡는 단계
 - [D03 요구사항 명세](docs/requirements.md): 요구사항 계층, 수치 목표, 우선순위, 판정 방법
+- [4일차 D06·D08 시스템 구조와 안전 개념](docs/architecture.md): 현재 데이터 흐름·인터페이스·검증 경계
+- [5일차 D05 계획과 위험 목록](docs/plan.md): 일차별 산출물과 위험·대응, [D04 시험·추적표](docs/tests.md)
 - [개발 범위와 완료 기준](docs/development-scope.md): 이번 단계의 합격 조건과 단계별 확인 방법
 - [03 Design 초안](docs/design.md): 시스템 구조, 장면 구성, 안전 개념
 - [5일차 기능 분해서](docs/functions.md): F-01~F-08의 역할, 정상·차단·경로 없음 흐름, 요구사항과 코드 연결

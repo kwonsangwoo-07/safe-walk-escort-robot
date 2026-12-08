@@ -5,13 +5,13 @@
 | ID | 산출물 | 저장소 위치 | 단계 | 상태 | 이번 범위와의 관계 |
 | --- | --- | --- | --- | --- | --- |
 | D01 | 문제 정의서 | [problem.md](problem.md) | 01 Discovery | 작성·검토 대기 | 전체 서비스의 문제와 대표 상황 |
-| D02 | 팀 차터 | — | 01 Discovery | 저장소 미등록 | 팀 운영 문서 확인 필요 |
+| D02 | 팀 차터 | [charter.md](charter.md) | 01 Discovery | 초안·팀 역할 검토 대기 | 목표·범위·플랫폼과 미확정 담당자 표시 |
 | D03 | 요구사항 명세 | [requirements.md](requirements.md) | 02 Requirements | 작성·검토 대기 | 1차 Must R-01~R-03과 안전 조건 |
-| D04 | 테스트 시나리오·요구사항 추적표 | — | 02 Requirements | 별도 문서 미작성 | 현재 시험은 [test_navigation.py](../tests/test_navigation.py)에 존재 |
-| D05 | 일정·작업 분담·위험 목록 | — | 02 Requirements | 저장소 미등록 | 팀 계획 확인 필요 |
-| D06 | 시스템 구조·정보 흐름 | [design.md](design.md) | 03 Design | 초안 | 1차 흐름과 후속 서비스 구상을 구분 |
+| D04 | 테스트 시나리오·요구사항 추적표 | [tests.md](tests.md), [자동 시험](../tests/test_navigation.py) | 02 Requirements | 초안·팀 검토 대기 | R-01~R-03, S-01~S-03과 T-01~T-04 연결 |
+| D05 | 일정·작업 분담·위험 목록 | [plan.md](plan.md) | 02 Requirements | 초안·팀 역할 검토 대기 | 일차별 산출물, 미확정 담당자, 위험·대응 |
+| D06 | 시스템 구조·정보 흐름 | [architecture.md](architecture.md), [설계 상세](design.md) | 03 Design | 초안 | 1차 흐름과 후속 서비스 구상을 구분 |
 | D07 | MuJoCo 장면 구성표 | [scene.md](scene.md), [500 m XML](../scenes/safe_walk_500m.xml), [2,000 m XML](../scenes/safe_walk_2000m.xml), [기구 v2 XML](../models/escort_wheeled_v2.xml) | 03 Design | 7일차 갱신·팀 검토 대기 | 기존 경로 장면 v0, 기구 v1, 구동·센서 v2를 구분 |
-| D08 | 안전 개념 | [design.md](design.md) | 03 Design | 초안 | 경계 이탈만 현재 확인, 충돌은 후속 검증 |
+| D08 | 안전 개념 | [architecture.md](architecture.md), [설계 상세](design.md) | 03 Design | 초안 | 경계 이탈만 현재 확인, 충돌은 후속 검증 |
 | — | 기능 분해서 | [functions.md](functions.md) | 03 Design, 5일차 | 작성·검토 대기 | F-01~F-08, 요구사항·코드·시험 연결 |
 | — | 개념 설계서 | [concept.md](concept.md) | 03 Design, 5일차 | 작성·검토 대기 | 1차 임시 바퀴형 외형과 형태 후보 비교 |
 | — | 개발 환경 명세 | [env.md](env.md) | 03 Design, 5일차 | 작성·검토 대기 | 설치·실행 버전과 확인 명령 |
@@ -29,10 +29,12 @@
 
 ## 5일차 작업 사항
 
+- [D04 시험·추적표](tests.md)에 Must 3개와 안전 조건을 T-01~T-04의 Given/When/Then, 실제 자동 시험에 연결했습니다.
+- [D05 계획·위험 목록](plan.md)에 일차별 산출물과 위험·대응을 적었습니다. 팀원별 담당과 실제 마감은 아직 확정되지 않았습니다.
 - 현재 Must 3개를 [기능 분해서](functions.md)의 F-01~F-08에 연결했습니다. 정상·차단·경로 없음의 분기를 구분했습니다.
 - [개념 설계서](concept.md)에 4바퀴형·4족형·이족형의 적합성과 위험을 비교했습니다. 1차 장면에는 임시 4바퀴형을 유지하되 실제 제작 형태는 확정하지 않았습니다.
 - [개발 환경 명세](env.md)에 로컬에서 확인한 버전과 재현 명령을 기록했습니다.
-- 본 목록에서 기존 산출물과 5일차 문서의 상태를 구분했습니다. 미등록 문서를 작성된 것으로 표시하지 않았습니다.
+- 본 목록에서 기존 산출물과 5일차 문서의 작성·팀 검토 상태를 구분했습니다.
 
 ## 6일차 산출물
 
@@ -51,6 +53,6 @@
 
 ## 다음 검토 항목
 
-1. 팀이 D02 팀 차터와 D05 계획 문서를 저장소에 등록할지 결정합니다.
-2. D04 추적표를 작성한다면 R-01~R-03, S-01~S-02를 시험 T-01~T-04와 연결합니다.
+1. 팀이 [D02 차터](charter.md)와 [D05 계획](plan.md)의 담당자·검토 방식·실제 마감을 확정합니다.
+2. [D04 추적표](tests.md)의 시나리오와 결과를 팀이 검토하고 후속 검증 단계에서 갱신합니다.
 3. 후보 보행 구간의 실제 지형을 조사한 뒤 [개념 설계서](concept.md)의 로봇 형태 결정을 다시 검토합니다.
