@@ -1,6 +1,6 @@
 # 5일차 기능 분해 — 야간 보행자 동행 로봇의 1차 이동 시연
 
-상태: 팀 검토용 v0.1 · 작성: 프로젝트 팀 · 근거: [D03 요구사항](requirements.md), [개발 범위](development-scope.md)
+상태: 검토용 v0.1 · 작성: 1인 수행자 · 근거: [D03 요구사항](requirements.md), [개발 범위](development-scope.md)
 
 ## 범위와 기능 흐름
 

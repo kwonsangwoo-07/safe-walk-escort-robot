@@ -1,6 +1,6 @@
 # 03 Design v0.2 — 야간 보행자 동행 로봇
 
-상태: 팀 검토용  |  대응 요구사항: R-01~R-03, S-01~S-03 (`docs/requirements.md`)
+상태: 검토용  |  대응 요구사항: R-01~R-03, S-01~S-03 (`docs/requirements.md`)
 
 ## 이번 개발에서 구현하는 정보 흐름
 

@@ -1,6 +1,6 @@
 # 5일차 개발 환경 명세
 
-상태: 팀 검토용 v0.1 · 확인 환경: Windows, PowerShell · 저장소: [safe-walk-escort-robot](https://github.com/kwonsangwoo-07/safe-walk-escort-robot)
+상태: 검토용 v0.1 · 확인 환경: Windows, PowerShell · 저장소: [safe-walk-escort-robot](https://github.com/kwonsangwoo-07/safe-walk-escort-robot)
 
 ## 기준 파일과 확인된 로컬 환경
 
@@ -15,7 +15,7 @@
 | 장면 형식 | MJCF, 확장자 `.xml` | `scenes/safe_walk_500m.xml`, `scenes/safe_walk_2000m.xml` |
 | 형상 관리 | GitHub의 `main` 브랜치 | Git 저장소로 관리 |
 
-오른쪽 버전은 **이 컴퓨터에서 확인한 값**입니다. 모든 팀원의 컴퓨터가 같다는 뜻은 아닙니다. `uv.lock`을 기준으로 의존성을 설치하고, 실행 전에 로컬 버전을 출력해 기록합니다.
+오른쪽 버전은 **이 컴퓨터에서 확인한 값**입니다. 다른 컴퓨터에서도 동일하다는 뜻은 아닙니다. `uv.lock`을 기준으로 의존성을 설치하고, 실행 전에 로컬 버전을 출력해 기록합니다.
 
 ## 파일의 역할
 

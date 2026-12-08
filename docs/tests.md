@@ -1,6 +1,6 @@
 # D04 테스트 시나리오·요구사항 추적표
 
-상태: **팀 검토용 v0.1** · 1차 이동 시뮬레이션 기준 · 관련 [D03 요구사항](requirements.md), [자동 시험](../tests/test_navigation.py), [5일차 실행 기록](day5-verification.md)
+상태: **검토용 v0.1** · 1차 이동 시뮬레이션 기준 · 관련 [D03 요구사항](requirements.md), [자동 시험](../tests/test_navigation.py), [5일차 실행 기록](day5-verification.md)
 
 요구사항 한 개가 어떤 시험으로 확인되는지 연결합니다. 아래의 `확인됨`은 현재 코드와 MuJoCo 장면의 시뮬레이션 판정이며 실물 로봇 성능이 아닙니다.
 

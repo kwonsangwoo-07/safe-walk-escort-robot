@@ -1,6 +1,6 @@
 # 7일차 센서 설계 — 야간 보행자 동행 로봇
 
-03 Design ⑤ · 상태: 팀 검토용 v0.1 · 근거: [기능 분해](functions.md), [요구사항](requirements.md), [기구 설계](mechanism.md)
+03 Design ⑤ · 상태: 검토용 v0.1 · 근거: [기능 분해](functions.md), [요구사항](requirements.md), [기구 설계](mechanism.md)
 
 ## 기능별 필요한 정보
 

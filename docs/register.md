@@ -1,40 +1,40 @@
 # 프로젝트 산출물 목록
 
-상태 기준: **작성**은 파일이 존재한다는 뜻이며 팀 검토·승인을 의미하지 않습니다. 실제 팀 검토를 마친 뒤 상태를 변경합니다. 저장소에 파일이 없는 항목은 **저장소 미등록**으로 표시합니다.
+수행 형태: **1인 프로젝트**. 상태 기준: **작성**은 파일이 존재한다는 뜻이며 지도 교사의 검토·승인을 의미하지 않습니다. 피드백을 받고 반영한 뒤 상태를 변경합니다. 저장소에 파일이 없는 항목은 **저장소 미등록**으로 표시합니다.
 
 | ID | 산출물 | 저장소 위치 | 단계 | 상태 | 이번 범위와의 관계 |
 | --- | --- | --- | --- | --- | --- |
 | D01 | 문제 정의서 | [problem.md](problem.md) | 01 Discovery | 작성·검토 대기 | 전체 서비스의 문제와 대표 상황 |
-| D02 | 팀 차터 | [charter.md](charter.md) | 01 Discovery | 초안·팀 역할 검토 대기 | 목표·범위·플랫폼과 미확정 담당자 표시 |
+| D02 | 팀 차터 | [charter.md](charter.md) | 01 Discovery | 1인 수행 초안·검토 대기 | 목표·범위·플랫폼과 1인 담당 |
 | D03 | 요구사항 명세 | [requirements.md](requirements.md) | 02 Requirements | 작성·검토 대기 | 1차 Must R-01~R-03과 안전 조건 |
-| D04 | 테스트 시나리오·요구사항 추적표 | [tests.md](tests.md), [자동 시험](../tests/test_navigation.py) | 02 Requirements | 초안·팀 검토 대기 | R-01~R-03, S-01~S-03과 T-01~T-04 연결 |
-| D05 | 일정·작업 분담·위험 목록 | [plan.md](plan.md) | 02 Requirements | 초안·팀 역할 검토 대기 | 일차별 산출물, 미확정 담당자, 위험·대응 |
+| D04 | 테스트 시나리오·요구사항 추적표 | [tests.md](tests.md), [자동 시험](../tests/test_navigation.py) | 02 Requirements | 초안·검토 대기 | R-01~R-03, S-01~S-03과 T-01~T-04 연결 |
+| D05 | 일정·담당·위험 목록 | [plan.md](plan.md) | 02 Requirements | 1인 수행 초안·검토 대기 | 일차별 산출물, 1인 담당, 위험·대응 |
 | D06 | 시스템 구조·정보 흐름 | [architecture.md](architecture.md), [설계 상세](design.md) | 03 Design | 초안 | 1차 흐름과 후속 서비스 구상을 구분 |
-| D07 | MuJoCo 장면 구성표 | [scene.md](scene.md), [500 m XML](../scenes/safe_walk_500m.xml), [2,000 m XML](../scenes/safe_walk_2000m.xml), [기구 v2 XML](../models/escort_wheeled_v2.xml) | 03 Design | 7일차 갱신·팀 검토 대기 | 기존 경로 장면 v0, 기구 v1, 구동·센서 v2를 구분 |
+| D07 | MuJoCo 장면 구성표 | [scene.md](scene.md), [500 m XML](../scenes/safe_walk_500m.xml), [2,000 m XML](../scenes/safe_walk_2000m.xml), [기구 v2 XML](../models/escort_wheeled_v2.xml) | 03 Design | 7일차 갱신·검토 대기 | 기존 경로 장면 v0, 기구 v1, 구동·센서 v2를 구분 |
 | D08 | 안전 개념 | [architecture.md](architecture.md), [설계 상세](design.md) | 03 Design | 초안 | 경계 이탈만 현재 확인, 충돌은 후속 검증 |
 | — | 기능 분해서 | [functions.md](functions.md) | 03 Design, 5일차 | 작성·검토 대기 | F-01~F-08, 요구사항·코드·시험 연결 |
 | — | 개념 설계서 | [concept.md](concept.md) | 03 Design, 5일차 | 작성·검토 대기 | 1차 임시 바퀴형 외형과 형태 후보 비교 |
 | — | 개발 환경 명세 | [env.md](env.md) | 03 Design, 5일차 | 작성·검토 대기 | 설치·실행 버전과 확인 명령 |
 | — | 개발 범위·완료 기준 | [development-scope.md](development-scope.md) | 개발 계획 | 작성·검토 대기 | 1차 완료와 전체 로봇 완성 구분 |
-| — | 5일차 실행 확인 기록 | [day5-verification.md](day5-verification.md) | 검증 기록 | 실행 확인·팀 검토 대기 | 현재 자동 시험과 네 시나리오 결과 |
-| — | 6일차 기구 설계서 | [mechanism.md](mechanism.md) | 03 Design, 6일차 | 작성·팀 검토 대기 | 목표 위치·관절·치수·정적 회전 여유 |
+| — | 5일차 실행 확인 기록 | [day5-verification.md](day5-verification.md) | 검증 기록 | 실행 확인·검토 대기 | 현재 자동 시험과 네 시나리오 결과 |
+| — | 6일차 기구 설계서 | [mechanism.md](mechanism.md) | 03 Design, 6일차 | 작성·검토 대기 | 목표 위치·관절·치수·정적 회전 여유 |
 | — | 6일차 기구 모델과 그림 | [기구 v1 XML](../models/escort_wheeled_v1.xml), [사선 보기](images/escort_v1_oblique.png), [위에서 보기](images/escort_v1_top.png) | 03 Design, 6일차 | 모델 로딩·렌더링 확인 | 두 바퀴 관절과 실제 MuJoCo 화면 |
-| — | 6일차 모델 확인 결과 | [day6-verification.md](day6-verification.md), [기구 확인 시험](../tests/test_mechanism.py) | 검증 기록 | 40개 자동 시험 통과·팀 검토 대기 | 정적 외곽·회전 여유와 결과 해석 |
-| — | 4→5→6일차 발표 메모 | [presentation-notes.md](presentation-notes.md) | 발표 준비 | 작성·팀 검토 대기 | 단계별 변화, 실제 MuJoCo 그림, 설명 문안 |
-| — | 7일차 구동·전기 설계서 | [drive.md](drive.md) | 03 Design, 7일차 | 작성·팀 검토 대기 | 토크·속도·전력 예산·전원 연결 |
-| — | 7일차 센서 설계서 | [sensors.md](sensors.md) | 03 Design, 7일차 | 작성·팀 검토 대기 | 기능별 감지·높이별 광선 비교·가상 위치 |
-| — | 7일차 BOM | [bom.md](bom.md) | 03 Design, 7일차 | 사양 목표 초안·팀 검토 대기 | 부품·수량·시뮬레이션 요소·근거 연결 |
+| — | 6일차 모델 확인 결과 | [day6-verification.md](day6-verification.md), [기구 확인 시험](../tests/test_mechanism.py) | 검증 기록 | 40개 자동 시험 통과·검토 대기 | 정적 외곽·회전 여유와 결과 해석 |
+| — | 4→5→6일차 발표 메모 | [presentation-notes.md](presentation-notes.md) | 발표 준비 | 작성·검토 대기 | 단계별 변화, 실제 MuJoCo 그림, 설명 문안 |
+| — | 7일차 구동·전기 설계서 | [drive.md](drive.md) | 03 Design, 7일차 | 작성·검토 대기 | 토크·속도·전력 예산·전원 연결 |
+| — | 7일차 센서 설계서 | [sensors.md](sensors.md) | 03 Design, 7일차 | 작성·검토 대기 | 기능별 감지·높이별 광선 비교·가상 위치 |
+| — | 7일차 BOM | [bom.md](bom.md) | 03 Design, 7일차 | 사양 목표 초안·검토 대기 | 부품·수량·시뮬레이션 요소·근거 연결 |
 | — | 7일차 모델·확인 그림 | [기구 v2 XML](../models/escort_wheeled_v2.xml), [토크 그래프](images/drive_torque_v2.svg), [센서 그림](images/sensor_height_v2.png) | 03 Design, 7일차 | 모델 로딩·그림 확인 | 이상적 토크 상한과 센서 설치점 |
-| — | 7일차 실행 확인 기록 | [day7-verification.md](day7-verification.md), [설계 시험](../tests/test_drive_sensors.py) | 검증 기록 | 실행 확인·팀 검토 대기 | 계산값·광선 적중·반례 시험 |
+| — | 7일차 실행 확인 기록 | [day7-verification.md](day7-verification.md), [설계 시험](../tests/test_drive_sensors.py) | 검증 기록 | 실행 확인·검토 대기 | 계산값·광선 적중·반례 시험 |
 
 ## 5일차 작업 사항
 
 - [D04 시험·추적표](tests.md)에 Must 3개와 안전 조건을 T-01~T-04의 Given/When/Then, 실제 자동 시험에 연결했습니다.
-- [D05 계획·위험 목록](plan.md)에 일차별 산출물과 위험·대응을 적었습니다. 팀원별 담당과 실제 마감은 아직 확정되지 않았습니다.
+- [D05 계획·위험 목록](plan.md)에 일차별 산출물과 위험·대응을 적었습니다. 모든 작업은 1인 수행이며 별도 달력 마감일은 제공되지 않았습니다.
 - 현재 Must 3개를 [기능 분해서](functions.md)의 F-01~F-08에 연결했습니다. 정상·차단·경로 없음의 분기를 구분했습니다.
 - [개념 설계서](concept.md)에 4바퀴형·4족형·이족형의 적합성과 위험을 비교했습니다. 1차 장면에는 임시 4바퀴형을 유지하되 실제 제작 형태는 확정하지 않았습니다.
 - [개발 환경 명세](env.md)에 로컬에서 확인한 버전과 재현 명령을 기록했습니다.
-- 본 목록에서 기존 산출물과 5일차 문서의 작성·팀 검토 상태를 구분했습니다.
+- 본 목록에서 기존 산출물과 5일차 문서의 작성·검토 상태를 구분했습니다.
 
 ## 6일차 산출물
 
@@ -53,6 +53,6 @@
 
 ## 다음 검토 항목
 
-1. 팀이 [D02 차터](charter.md)와 [D05 계획](plan.md)의 담당자·검토 방식·실제 마감을 확정합니다.
-2. [D04 추적표](tests.md)의 시나리오와 결과를 팀이 검토하고 후속 검증 단계에서 갱신합니다.
+1. 수행자가 [D02 차터](charter.md)와 [D05 계획](plan.md)의 일정·우선순위를 지도 교사 피드백에 맞춰 갱신합니다.
+2. 수행자가 [D04 추적표](tests.md)의 시나리오와 결과를 검토하고 후속 검증 단계에서 갱신합니다.
 3. 후보 보행 구간의 실제 지형을 조사한 뒤 [개념 설계서](concept.md)의 로봇 형태 결정을 다시 검토합니다.
