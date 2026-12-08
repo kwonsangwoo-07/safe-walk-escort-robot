@@ -10,7 +10,7 @@
 | D04 | 테스트 시나리오·요구사항 추적표 | — | 02 Requirements | 별도 문서 미작성 | 현재 시험은 [test_navigation.py](../tests/test_navigation.py)에 존재 |
 | D05 | 일정·작업 분담·위험 목록 | — | 02 Requirements | 저장소 미등록 | 팀 계획 확인 필요 |
 | D06 | 시스템 구조·정보 흐름 | [design.md](design.md) | 03 Design | 초안 | 1차 흐름과 후속 서비스 구상을 구분 |
-| D07 | MuJoCo 장면 구성표 | [scene.md](scene.md), [500 m XML](../scenes/safe_walk_500m.xml), [2,000 m XML](../scenes/safe_walk_2000m.xml) | 03 Design | 6일차 갱신·팀 검토 대기 | 기존 경로 장면 v0와 기구 v1을 구분 |
+| D07 | MuJoCo 장면 구성표 | [scene.md](scene.md), [500 m XML](../scenes/safe_walk_500m.xml), [2,000 m XML](../scenes/safe_walk_2000m.xml), [기구 v2 XML](../models/escort_wheeled_v2.xml) | 03 Design | 7일차 갱신·팀 검토 대기 | 기존 경로 장면 v0, 기구 v1, 구동·센서 v2를 구분 |
 | D08 | 안전 개념 | [design.md](design.md) | 03 Design | 초안 | 경계 이탈만 현재 확인, 충돌은 후속 검증 |
 | — | 기능 분해서 | [functions.md](functions.md) | 03 Design, 5일차 | 작성·검토 대기 | F-01~F-08, 요구사항·코드·시험 연결 |
 | — | 개념 설계서 | [concept.md](concept.md) | 03 Design, 5일차 | 작성·검토 대기 | 1차 임시 바퀴형 외형과 형태 후보 비교 |
@@ -27,12 +27,27 @@
 | — | 7일차 모델·확인 그림 | [기구 v2 XML](../models/escort_wheeled_v2.xml), [토크 그래프](images/drive_torque_v2.svg), [센서 그림](images/sensor_height_v2.png) | 03 Design, 7일차 | 모델 로딩·그림 확인 | 이상적 토크 상한과 센서 설치점 |
 | — | 7일차 실행 확인 기록 | [day7-verification.md](day7-verification.md), [설계 시험](../tests/test_drive_sensors.py) | 검증 기록 | 실행 확인·팀 검토 대기 | 계산값·광선 적중·반례 시험 |
 
-## 5일차 반영 내역
+## 5일차 작업 사항
 
 - 현재 Must 3개를 [기능 분해서](functions.md)의 F-01~F-08에 연결했습니다. 정상·차단·경로 없음의 분기를 구분했습니다.
 - [개념 설계서](concept.md)에 4바퀴형·4족형·이족형의 적합성과 위험을 비교했습니다. 1차 장면에는 임시 4바퀴형을 유지하되 실제 제작 형태는 확정하지 않았습니다.
 - [개발 환경 명세](env.md)에 로컬에서 확인한 버전과 재현 명령을 기록했습니다.
 - 본 목록에서 기존 산출물과 5일차 문서의 상태를 구분했습니다. 미등록 문서를 작성된 것으로 표시하지 않았습니다.
+
+## 6일차 산출물
+
+- [기구 설계서](mechanism.md): 목표 위치, 바퀴 관절, 치수와 3 m 보행로에서의 정적 회전 범위를 기록했습니다.
+- [기구 모델 v1](../models/escort_wheeled_v1.xml)과 [사선](images/escort_v1_oblique.png)·[위쪽](images/escort_v1_top.png) MuJoCo 그림을 추가했습니다.
+- [D07 장면 구성표](scene.md)에 기존 경로 장면과 새 기구 모델의 역할을 구분했습니다.
+- [실행 확인 기록](day6-verification.md)에 외곽 0.76 × 0.80 m, 회전 지름 0.994 m, 최소 경계 여유 0.353 m를 기록했습니다. 모두 **가정한 장면의 정적 기하 결과**입니다.
+
+## 7일차 산출물
+
+- [구동·전기 설계서](drive.md): 평지 가정의 바퀴당 설계 목표 0.8769 N·m, 약 80 rpm, 전력 예산 56 W를 계산했습니다.
+- [센서 설계서](sensors.md): 센서 높이 0.16 m와 0.08 m에서 시험 상자에 맞은 MuJoCo 광선 수를 비교했습니다.
+- [BOM](bom.md): 설계 사양 목표와 수량, 시뮬레이션 요소, 근거 문서를 연결했습니다. 제품·가격은 미선정입니다.
+- [토크 그래프](images/drive_torque_v2.svg)와 [거리 센서 MuJoCo 그림](images/sensor_height_v2.png), [모델 v2](../models/escort_wheeled_v2.xml), [실행 확인 기록](day7-verification.md)을 추가했습니다.
+- [D07 장면 구성표](scene.md#7일차-v2-관찰용-구성)에 센서 설치점과 관찰 카메라·시험 장애물을 정리했습니다.
 
 ## 다음 검토 항목
 
