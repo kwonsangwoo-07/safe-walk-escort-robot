@@ -7,11 +7,11 @@
 | D01 | 문제 정의서 | [problem.md](problem.md) | 01 Discovery | 작성·검토 대기 | 전체 서비스의 문제와 대표 상황 |
 | D02 | 팀 차터 | [charter.md](charter.md) | 01 Discovery | 1인 수행 초안·검토 대기 | 목표·범위·플랫폼과 1인 담당 |
 | D03 | 요구사항 명세 | [requirements.md](requirements.md) | 02 Requirements | 작성·검토 대기 | 1차 Must R-01~R-03과 안전 조건 |
-| D04 | 테스트 시나리오·요구사항 추적표 | [tests.md](tests.md), [자동 시험](../tests/test_navigation.py) | 02 Requirements | 초안·검토 대기 | R-01~R-03, S-01~S-03과 T-01~T-04 연결 |
-| D05 | 일정·담당·위험 목록 | [plan.md](plan.md) | 02 Requirements | 1인 수행 초안·검토 대기 | 일차별 산출물, 1인 담당, 위험·대응 |
-| D06 | 시스템 구조·정보 흐름 | [architecture.md](architecture.md), [설계 상세](design.md) | 03 Design | 초안 | 1차 흐름과 후속 서비스 구상을 구분 |
+| D04 | 테스트 시나리오·요구사항 추적표 | [tests.md](tests.md), [자동 시험](../tests/test_navigation.py) | 02 Requirements / 9일차 갱신 | v0.2·검토 대기 | 기존 T-01~T-04와 단위·전이·통합·조건 시험 계획 |
+| D05 | 일정·담당·위험 목록 | [plan.md](plan.md), [상세 WBS](wbs.md) | 02 Requirements / 8·9일차 갱신 | v0.3·검토 대기 | 1인 담당, K-01~K-09, 후속 작업 순서 |
+| D06 | 시스템 구조·정보 흐름 | [architecture.md](architecture.md), [소프트웨어 구조](software.md), [설계 상세](design.md) | 03 Design | 9일차 갱신·검토 대기 | 현재와 예정 모듈·입출력·단위 구분 |
 | D07 | MuJoCo 장면 구성표 | [scene.md](scene.md), [500 m XML](../scenes/safe_walk_500m.xml), [2,000 m XML](../scenes/safe_walk_2000m.xml), [기구 v2 XML](../models/escort_wheeled_v2.xml) | 03 Design | 7일차 갱신·검토 대기 | 기존 경로 장면 v0, 기구 v1, 구동·센서 v2를 구분 |
-| D08 | 안전 개념 | [architecture.md](architecture.md), [설계 상세](design.md) | 03 Design | 초안 | 경계 이탈만 현재 확인, 충돌은 후속 검증 |
+| D08 | 안전 개념·위험 평가 | [architecture.md](architecture.md), [위험 평가](risk.md), [설계 상세](design.md) | 03 Design | 8일차 갱신·검토 대기 | H-01~H-06의 현재 검사와 남은 검증 구분 |
 | — | 기능 분해서 | [functions.md](functions.md) | 03 Design, 5일차 | 작성·검토 대기 | F-01~F-08, 요구사항·코드·시험 연결 |
 | — | 개념 설계서 | [concept.md](concept.md) | 03 Design, 5일차 | 작성·검토 대기 | 1차 임시 바퀴형 외형과 형태 후보 비교 |
 | — | 개발 환경 명세 | [env.md](env.md) | 03 Design, 5일차 | 작성·검토 대기 | 설치·실행 버전과 확인 명령 |
@@ -26,6 +26,11 @@
 | — | 7일차 BOM | [bom.md](bom.md) | 03 Design, 7일차 | 사양 목표 초안·검토 대기 | 부품·수량·시뮬레이션 요소·근거 연결 |
 | — | 7일차 모델·확인 그림 | [기구 v2 XML](../models/escort_wheeled_v2.xml), [토크 그래프](images/drive_torque_v2.svg), [센서 그림](images/sensor_height_v2.png) | 03 Design, 7일차 | 모델 로딩·그림 확인 | 이상적 토크 상한과 센서 설치점 |
 | — | 7일차 실행 확인 기록 | [day7-verification.md](day7-verification.md), [설계 시험](../tests/test_drive_sensors.py) | 검증 기록 | 실행 확인·검토 대기 | 계산값·광선 적중·반례 시험 |
+| — | 8일차 동작 설계 | [behavior.md](behavior.md) | 03 Design, 8일차 | 설계 초안·구현 전 | Q0~Q9 상태, E-01~E-14 전이, 시간·복구 |
+| — | 8일차 위험성 평가 | [risk.md](risk.md), [계획 갱신](plan.md) | 03 Design, 8일차 | 설계 초안·현장 미검증 | 안전 위험 H-01~H-06, 프로젝트 위험 K-07~K-09 |
+| — | 9일차 소프트웨어 구조 | [software.md](software.md) | 03 Design, 9일차 | 설계 초안·검토 대기 | 기존 함수와 10일차 구현 예정 함수 구분 |
+| — | 9일차 시험 목록 v2 | [tests.md](tests.md) | 03 Design, 9일차 | 목록 작성·신규 시험 예정 | U·S·I·T·C 수준과 기존/예정 구분 |
+| — | 9일차 상세 WBS·개발 기준 | [wbs.md](wbs.md) | 03 Design, 9일차 | 개발 기준 초안·검토 대기 | 10~16일차 1인 작업, 기준 문서 판·변경 절차 |
 
 ## 5일차 작업 사항
 
@@ -51,8 +56,19 @@
 - [토크 그래프](images/drive_torque_v2.svg)와 [거리 센서 MuJoCo 그림](images/sensor_height_v2.png), [모델 v2](../models/escort_wheeled_v2.xml), [실행 확인 기록](day7-verification.md)을 추가했습니다.
 - [D07 장면 구성표](scene.md#7일차-v2-관찰용-구성)에 센서 설치점과 관찰 카메라·시험 장애물을 정리했습니다.
 
+## 8일차 산출물
+
+- [동작 설계](behavior.md)에 현재 경로 시연에 대응하는 상태·시간 제한·전이 E-01~E-14·실패 복구를 적었습니다. 시간 감시와 명시적 상태 기계는 구현 전입니다.
+- [위험성 평가](risk.md)에 안전 위험 H-01~H-06의 피해·심각도·가능성·설계 대책을 적고, [D05 계획](plan.md)에 K-07~K-09를 추가했습니다.
+
+## 9일차 산출물
+
+- [소프트웨어 구조](software.md)에 현재 함수와 10일차 구현 예정 함수의 입력·출력·단위·근거 문서를 연결했습니다.
+- [D04 시험 목록 v2](tests.md#9일차-시험-목록-v2)에 단위·전이·통합·시스템·조건 시험의 완료/예정 상태를 구분했습니다.
+- [상세 WBS와 개발 기준](wbs.md)에 10~16일차 작업, 1인 담당, 문서 판과 변경 절차를 기록했습니다.
+
 ## 다음 검토 항목
 
-1. 수행자가 [D02 차터](charter.md)와 [D05 계획](plan.md)의 일정·우선순위를 지도 교사 피드백에 맞춰 갱신합니다.
-2. 수행자가 [D04 추적표](tests.md)의 시나리오와 결과를 검토하고 후속 검증 단계에서 갱신합니다.
-3. 후보 보행 구간의 실제 지형을 조사한 뒤 [개념 설계서](concept.md)의 로봇 형태 결정을 다시 검토합니다.
+1. 10일차에 [전이·안전 시험](tests.md#9일차-시험-목록-v2)을 먼저 작성하고 [소프트웨어 구조](software.md)의 예정 모듈을 구현합니다.
+2. [위험 평가](risk.md)의 사람·차량 충돌, 낮은 장애물, 실제 위치·정지 성능은 현장 및 동적 시험 전까지 미검증으로 유지합니다.
+3. 후보 보행 구간의 실제 지형과 지도 교사 피드백을 반영해 [개념 설계](concept.md)와 [개발 기준](wbs.md)을 갱신합니다.
