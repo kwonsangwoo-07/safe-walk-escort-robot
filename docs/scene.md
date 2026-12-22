@@ -34,3 +34,7 @@
 | ![500 m 보행로 시작 부근의 MuJoCo 렌더](images/scene_v0_500m.png) | ![기구 v1의 MuJoCo 렌더](images/escort_v1_oblique.png) |
 
 기구의 위쪽 시점과 정적 여유 계산은 [기구 설계서](mechanism.md#실제-mujoco-확인-그림)에 있습니다. 세 이미지는 모두 MuJoCo 모델에서 직접 렌더링했습니다.
+
+## 발표 피드백용 동행·복귀 시연
+
+[추가 시연](escort-patrol-feedback.md)은 기존 경로 장면 v0의 `escort_robot`과 `pedestrian` mocap 표지를 함께 움직이고, 보행자 종료 후 로봇만 반대 방향으로 움직입니다. 새 XML 모델을 만들거나 7일차 기구 v2를 장거리 장면에 연결한 것은 아닙니다. [실제 MuJoCo 그림](images/escort_night_side_by_side.png)은 어두운 장면의 옆 배치를 보여줍니다.

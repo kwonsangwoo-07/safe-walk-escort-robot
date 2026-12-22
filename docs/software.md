@@ -22,6 +22,7 @@
 | 구현됨 | `src/navigation.py` · `plan_route(positions, pedestrian_edges, start, goal, blocked_edges)` | 지점·연결·차단 연결 → 순서 있는 지점 목록 또는 경로 없음 오류 | [요구사항](requirements.md) R-01·R-02, E-04·E-05 |
 | 구현됨 | `src/navigation.py` · `route_distance(positions, route)` | 지점 좌표 `m`·경로 → 전체 거리 `float, m` | [기능 분해](functions.md), 시간 참고값 |
 | 구현됨 | `tools/run_navigation_demo.py` · `run_demo(length_m, blocked)` | 길이 `m`·사전 차단 여부 `bool` → 경로, 거리 `m`, 좌표 기록 건수, 목표 오차 `m`, 경계 밖 건수, `passed` | [D04 시험](tests.md) T-01~T-04 |
+| 보조 시연 | `tools/run_escort_patrol_demo.py` · `run_escort_patrol(length_m, person_lane_y_m)` | 길이·사전 지정한 사람 가로 위치 `m` → 나란히 이동·복귀 거리 `m`, 평면 근사 여유 `m`, 오차 `m`, 결과 | [발표 피드백](escort-patrol-feedback.md) P-01; 사람 추적 아님 |
 | 예정 | `src/behavior.py` · `EscortFSM.step(event, observation)` | 사건 종류와 관측값(길이 `m`, 위치 `m`, 경과 `s`) → 다음 상태 Q0~Q9, 이동 허용 여부, 오류 사유 | [전이표](behavior.md#전이표) E-01~E-14 |
 | 예정 | `src/safety.py` · `inside_path(x_m, y_m, length_m, half_width_m)` | 표지 중심·경로 길이·외형 반폭 `m` → 경계 안 여부 `bool` | [위험](risk.md) H-02, S-01 |
 | 예정 | `src/safety.py` · `within_time_budget(state, elapsed_s, route_distance_m)` | 상태·누적 시간 `s`·경로 거리 `m` → 제한 안 여부 `bool` | [동작 설계](behavior.md#상태와-시간-제한), K-09 |

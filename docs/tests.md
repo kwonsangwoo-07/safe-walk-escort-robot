@@ -1,6 +1,6 @@
-# D04 테스트 시나리오·요구사항 추적표 — v2
+# D04 테스트 시나리오·요구사항 추적표 — v3
 
-상태: **1인 수행 설계 v0.2** · 1차 이동 시뮬레이션 기준 · 관련 [D03 요구사항](requirements.md), [자동 시험](../tests/test_navigation.py), [5일차 실행 기록](day5-verification.md)
+상태: **1인 수행 설계 v0.3** · 1차 이동 시뮬레이션 기준 · 관련 [D03 요구사항](requirements.md), [자동 시험](../tests/test_navigation.py), [5일차 실행 기록](day5-verification.md)
 
 요구사항 한 개가 어떤 시험으로 확인되는지 연결합니다. 아래의 `완료`는 현재 코드와 MuJoCo 장면의 시뮬레이션 판정이며 실물 로봇 성능이 아닙니다.
 
@@ -60,3 +60,12 @@
 전이표에는 **14개 ID가 있고 전이 시험도 14개 ID**입니다. S-14는 여러 진행 상태를 같은 규칙으로 검사합니다. 현재 코드는 명시적 Q 상태나 외부 정지 입력을 구현하지 않았으므로 이 표는 설계·시험 계획입니다. 10일차에 시험을 먼저 작성하고 구현 뒤 결과를 기록합니다.
 
 이 절의 `S-01`~`S-14`는 **상태 전이 시험 번호**입니다. 앞의 `안전 요구 S-01`~`S-03`은 [D03 요구사항](requirements.md)의 번호이며 서로 다른 번호 체계입니다.
+
+## 발표 피드백에 따른 보조 시연
+
+이 두 시험은 기존 Must T-01~T-04의 합격 판정과 구분합니다. 현재 **사전 지정된 사람 위치와 기하 광선**만을 시험합니다.
+
+| 번호 | 확인 조건 | 자동 시험·결과 | 한계 |
+| --- | --- | --- | --- |
+| P-01 | 500 m·2,000 m에서 사람과 나란히 이동 후 로봇이 출발점 복귀; 평면 근사 여유 ≥0.20 m | [`test_person_stays_beside_marker_and_marker_returns`](../tests/test_escort_patrol_demo.py), [`test_a_too_close_person_lane_is_rejected`](../tests/test_escort_patrol_demo.py): 0.74 m 여유, 복귀 오차 0 m | 사람의 실제 움직임 감지·주행 제어 없음 |
+| P-02 | 10 cm 상자에 대한 조명 켬/끔 거리 광선 적중 수 비교 | [`test_range_rays_still_intersect_the_box_without_scene_lighting`](../tests/test_escort_patrol_demo.py): 양쪽 25/181개 | 실제 라이다 반사율·환경 성능 아님 |

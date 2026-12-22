@@ -6,12 +6,12 @@
 | --- | --- | --- | --- | --- | --- |
 | D01 | 문제 정의서 | [problem.md](problem.md) | 01 Discovery | 작성·검토 대기 | 전체 서비스의 문제와 대표 상황 |
 | D02 | 팀 차터 | [charter.md](charter.md) | 01 Discovery | 1인 수행 초안·검토 대기 | 목표·범위·플랫폼과 1인 담당 |
-| D03 | 요구사항 명세 | [requirements.md](requirements.md) | 02 Requirements | 작성·검토 대기 | 1차 Must R-01~R-03과 안전 조건 |
-| D04 | 테스트 시나리오·요구사항 추적표 | [tests.md](tests.md), [자동 시험](../tests/test_navigation.py) | 02 Requirements / 9일차 갱신 | v0.2·검토 대기 | 기존 T-01~T-04와 단위·전이·통합·조건 시험 계획 |
-| D05 | 일정·담당·위험 목록 | [plan.md](plan.md), [상세 WBS](wbs.md) | 02 Requirements / 8·9일차 갱신 | v0.3·검토 대기 | 1인 담당, K-01~K-09, 후속 작업 순서 |
+| D03 | 요구사항 명세 | [requirements.md](requirements.md) | 02 Requirements | v0.4·검토 대기 | Must R-01~R-03 유지, 피드백 보조 시연은 Should |
+| D04 | 테스트 시나리오·요구사항 추적표 | [tests.md](tests.md), [자동 시험](../tests/test_navigation.py) | 02 Requirements / 9일차 갱신 | v0.3·검토 대기 | 기존 T-01~T-04, 전이 시험 계획, 보조 시연 P-01·P-02 |
+| D05 | 일정·담당·위험 목록 | [plan.md](plan.md), [상세 WBS](wbs.md) | 02 Requirements / 8·9일차 갱신 | v0.4·검토 대기 | 1인 담당, K-01~K-10, 후속 작업 순서 |
 | D06 | 시스템 구조·정보 흐름 | [architecture.md](architecture.md), [소프트웨어 구조](software.md), [설계 상세](design.md) | 03 Design | 9일차 갱신·검토 대기 | 현재와 예정 모듈·입출력·단위 구분 |
 | D07 | MuJoCo 장면 구성표 | [scene.md](scene.md), [500 m XML](../scenes/safe_walk_500m.xml), [2,000 m XML](../scenes/safe_walk_2000m.xml), [기구 v2 XML](../models/escort_wheeled_v2.xml) | 03 Design | 7일차 갱신·검토 대기 | 기존 경로 장면 v0, 기구 v1, 구동·센서 v2를 구분 |
-| D08 | 안전 개념·위험 평가 | [architecture.md](architecture.md), [위험 평가](risk.md), [설계 상세](design.md) | 03 Design | 8일차 갱신·검토 대기 | H-01~H-06의 현재 검사와 남은 검증 구분 |
+| D08 | 안전 개념·위험 평가 | [architecture.md](architecture.md), [위험 평가](risk.md), [설계 상세](design.md) | 03 Design | 피드백 갱신·검토 대기 | H-01~H-07의 현재 검사와 남은 검증 구분 |
 | — | 기능 분해서 | [functions.md](functions.md) | 03 Design, 5일차 | 작성·검토 대기 | F-01~F-08, 요구사항·코드·시험 연결 |
 | — | 개념 설계서 | [concept.md](concept.md) | 03 Design, 5일차 | 작성·검토 대기 | 1차 임시 바퀴형 외형과 형태 후보 비교 |
 | — | 개발 환경 명세 | [env.md](env.md) | 03 Design, 5일차 | 작성·검토 대기 | 설치·실행 버전과 확인 명령 |
@@ -31,6 +31,7 @@
 | — | 9일차 소프트웨어 구조 | [software.md](software.md) | 03 Design, 9일차 | 설계 초안·검토 대기 | 기존 함수와 10일차 구현 예정 함수 구분 |
 | — | 9일차 시험 목록 v2 | [tests.md](tests.md) | 03 Design, 9일차 | 목록 작성·신규 시험 예정 | U·S·I·T·C 수준과 기존/예정 구분 |
 | — | 9일차 상세 WBS·개발 기준 | [wbs.md](wbs.md) | 03 Design, 9일차 | 개발 기준 초안·검토 대기 | 10~16일차 1인 작업, 기준 문서 판·변경 절차 |
+| — | 발표 피드백 확인 시연 | [설명·결과](escort-patrol-feedback.md), [시연 코드](../tools/run_escort_patrol_demo.py), [자동 시험](../tests/test_escort_patrol_demo.py), [MuJoCo 그림](images/escort_night_side_by_side.png) | 보조 시연 | 500 m·2,000 m 실행 확인 | 사전 지정한 사람 옆 이동·복귀, 어두운 장면의 거리 광선 |
 
 ## 5일차 작업 사항
 
@@ -66,6 +67,12 @@
 - [소프트웨어 구조](software.md)에 현재 함수와 10일차 구현 예정 함수의 입력·출력·단위·근거 문서를 연결했습니다.
 - [D04 시험 목록 v2](tests.md#9일차-시험-목록-v2)에 단위·전이·통합·시스템·조건 시험의 완료/예정 상태를 구분했습니다.
 - [상세 WBS와 개발 기준](wbs.md)에 10~16일차 작업, 1인 담당, 문서 판과 변경 절차를 기록했습니다.
+
+## 발표 피드백 반영
+
+- [사람 옆 이동·복귀·야간 센서 시연](escort-patrol-feedback.md)에 500 m·2,000 m의 왕복 결과와 MuJoCo 그림을 추가했습니다.
+- [요구사항](requirements.md)의 Must 3개는 유지하고 이 시연을 Should로 분리했습니다. [시험 목록](tests.md#발표-피드백에-따른-보조-시연)에 P-01·P-02를 연결했습니다.
+- [위험 평가](risk.md)에 사람의 갑작스러운 움직임 H-07과 사전 지정된 동행 결과의 오해 K-10을 기록했습니다.
 
 ## 다음 검토 항목
 

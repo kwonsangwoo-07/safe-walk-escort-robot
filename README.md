@@ -38,7 +38,9 @@
 
 - [8일차 동작 설계](docs/behavior.md): 상태·전이·시간 제한·실패 복구, [위험성 평가](docs/risk.md): 안전 위험과 D05 위험 갱신
 
-- [9일차 소프트웨어 구조](docs/software.md): 함수·입출력·단위, [시험 목록 v2](docs/tests.md#9일차-시험-목록-v2), [상세 WBS와 개발 기준](docs/wbs.md)
+- [9일차 소프트웨어 구조](docs/software.md): 함수·입출력·단위, [시험 목록](docs/tests.md), [상세 WBS와 개발 기준](docs/wbs.md)
+
+- [발표 피드백 확인 시연](docs/escort-patrol-feedback.md): 사람 옆 이동·로봇 복귀·어두운 장면의 거리 광선 비교와 MuJoCo 그림
 - [기구·센서 모델 v2](models/escort_wheeled_v2.xml): 이상적 바퀴 토크 제한과 센서 위치를 표현한 별도 모델
 - [기구 모델 v1](models/escort_wheeled_v1.xml), [기구 확인 코드](tools/check_mechanism.py), [기구 확인 시험](tests/test_mechanism.py)
 - [MuJoCo 500m 장면](scenes/safe_walk_500m.xml), [2km 장면](scenes/safe_walk_2000m.xml): 첫 배치 장면 v0

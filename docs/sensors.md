@@ -47,6 +47,10 @@
 
 ## 재현과 남은 검증
 
+### 야간 동행 피드백 확인
+
+[추가 동행·복귀 시연](escort-patrol-feedback.md)에서는 10 cm 상자에 대한 MuJoCo 거리 광선을 장면 조명을 켠 상태와 끈 상태에서 비교해 **각각 25/181개 적중**을 확인했습니다. 이는 `mj_ray`의 기하 교차 결과이며 실제 야외 라이다의 조도·반사율·비·안개 성능을 측정하지 않습니다. 현재의 **앞쪽 180° 센서 후보는 옆 보행자 관측과 동일하지 않으므로**, 사람을 인식하고 동행 간격을 유지하려면 센서 시야·설치 위치와 위치 추정 방법을 추가로 검증해야 합니다.
+
 ```powershell
 uv run --locked python tools/check_sensors.py --render
 uv run --locked pytest -q tests/test_drive_sensors.py
