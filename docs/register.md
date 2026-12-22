@@ -20,7 +20,7 @@
 | — | 6일차 기구 설계서 | [mechanism.md](mechanism.md) | 03 Design, 6일차 | 작성·검토 대기 | 목표 위치·관절·치수·정적 회전 여유 |
 | — | 6일차 기구 모델과 그림 | [기구 v1 XML](../models/escort_wheeled_v1.xml), [사선 보기](images/escort_v1_oblique.png), [위에서 보기](images/escort_v1_top.png) | 03 Design, 6일차 | 모델 로딩·렌더링 확인 | 두 바퀴 관절과 실제 MuJoCo 화면 |
 | — | 6일차 모델 확인 결과 | [day6-verification.md](day6-verification.md), [기구 확인 시험](../tests/test_mechanism.py) | 검증 기록 | 40개 자동 시험 통과·검토 대기 | 정적 외곽·회전 여유와 결과 해석 |
-| — | 1~7일차 발표 메모 | [presentation-notes.md](presentation-notes.md) | 발표 준비 | 7일차 갱신·검토 대기 | 짧은 대본, 단계별 변화, 실제 MuJoCo 그림과 핵심 수치 |
+| — | 1~7일차 프로젝트 진행 요약 | [presentation-notes.md](presentation-notes.md) | 공유 자료 | 7일차 갱신·검토 대기 | 단계별 변화, 실제 MuJoCo 그림, 핵심 수치와 검증 범위 |
 | — | 7일차 구동·전기 설계서 | [drive.md](drive.md) | 03 Design, 7일차 | 작성·검토 대기 | 토크·속도·전력 예산·전원 연결 |
 | — | 7일차 센서 설계서 | [sensors.md](sensors.md) | 03 Design, 7일차 | 작성·검토 대기 | 기능별 감지·높이별 광선 비교·가상 위치 |
 | — | 7일차 BOM | [bom.md](bom.md) | 03 Design, 7일차 | 사양 목표 초안·검토 대기 | 부품·수량·시뮬레이션 요소·근거 연결 |
