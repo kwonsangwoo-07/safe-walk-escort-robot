@@ -1,6 +1,6 @@
 # 8일차 동작 설계 — 경로 시연 상태와 전이
 
-03 Design ⑧ · 상태: **1인 수행 설계 초안 v0.1** · 근거: [기능 분해](functions.md), [요구사항](requirements.md), [7일차 센서 설계](sensors.md)
+03 Design ⑧ · 상태: **1인 수행 설계 초안 v0.1** · 근거: [기능 분해](functions.md), [요구사항](requirements.md), [7일차 센서 설계](sensors.md) · 함께 제출: [위험성 평가](risk.md), [D05 위험 목록 갱신](plan.md)
 
 ## 적용 범위
 

@@ -1,6 +1,6 @@
 # 9일차 시스템·소프트웨어 구조 — 1차 이동 시뮬레이션
 
-03 Design ⑦⑨ · D06 갱신 · 상태: **1인 수행 설계 초안 v0.1** · 근거: [요구사항](requirements.md), [동작 설계](behavior.md), [위험성 평가](risk.md)
+03 Design ⑦⑨ · D06 갱신 · 상태: **1인 수행 설계 초안 v0.1** · 근거: [요구사항](requirements.md), [동작 설계](behavior.md), [위험성 평가](risk.md) · 함께 제출: [시험 목록 v2](tests.md#9일차-시험-목록-v2), [상세 WBS](wbs.md), [산출물 목록](register.md)
 
 ## 시스템 흐름과 구현 경계
 
