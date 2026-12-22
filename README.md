@@ -32,7 +32,7 @@
 - [6일차 기구 설계서](docs/mechanism.md): 바퀴 관절·치수·회전 범위 계산과 MuJoCo 확인 그림
 - [D07 장면 구성 갱신](docs/scene.md): 기존 경로 장면 v0와 기구 모델 v1의 차이
 - [6일차 실행 결과](docs/day6-verification.md): 기구 모델의 치수·회전 여유와 실제 MuJoCo 그림
-- [4→5→6일차 발표 메모](docs/presentation-notes.md): 한 장 요약과 약 45초 설명 예시
+- [1~7일차 발표 메모](docs/presentation-notes.md): 단계별 그림과 약 30초 설명 예시
 - [7일차 구동·전기 설계](docs/drive.md), [센서 설계](docs/sensors.md), [BOM](docs/bom.md)
 - [7일차 설계 확인 기록](docs/day7-verification.md): 바퀴 토크·전력 예산과 거리 센서 높이 시험
 
